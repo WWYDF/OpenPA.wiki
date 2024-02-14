@@ -28,3 +28,8 @@ If the IP you were given looks like `209.159.158.98:64738`, then `209.159.158.98
 6. You can set a name for the server on your list by typing it in the `Label` box.
 7. Click `OK`, then `Connect`.
 
+---
+Video Tutorial Timestamp:
+
+[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)](https://youtu.be/mMbHiqQQSqk?t=895)
+

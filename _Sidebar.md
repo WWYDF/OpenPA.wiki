@@ -1,7 +1,15 @@
 ## Getting Started:
-- Installing r2modman
+- Installation: Mod Manager
+   - For Releases
+   - For Pre-Releases
 - Installing Mumble
+   - Download & Install
+   - First Time Setup
 - Configuring Mumble
+   - Noise Suppression
+   - Positional Audio Settings ⚠️
+   - Plugin Setup ⚠️
+   - Dark Mode
 - Finding a Server
 
 ## TalkState:

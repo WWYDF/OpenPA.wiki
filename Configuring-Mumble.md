@@ -95,3 +95,11 @@ This is also very important in order for Mumble to receive the data it needs for
 4. Click `Apply`.
 
 If you want [TalkState](/WWYDF/TalkState) to work, please visit the [TalkState Wiki](/WWYDF/TalkState#installation-guide) in addition to this.
+
+
+## Disclaimers & Volume Fixes
+* Everyone needs to have done these steps, including the mod install in order for this to work. Anyone who hasn't will just be full, normal audio. (Like talking on Discord.)
+
+* If someone's mic is bad or farther away (irl), you can right click on their name in Mumble and click "Local Volume Adjustment" to change their Gain specifically.
+
+* If you want to change the distance you can hear people, change "Maximum Distance". I recommend leaving the others alone.

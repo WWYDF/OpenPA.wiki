@@ -1,8 +1,9 @@
-Setting Up Mumble
+## Video Tutorial Timestamp
+[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)]()
 
-> Remember that the mod only currently supports Windows, and that MacOS and Linux support is untested and unsupported.
 
 ## Installation
+> Remember that the mod only currently supports Windows, and that MacOS and Linux support is untested and unsupported.
 1. Start by downloading Mumble from the [Mumble Official Website](https://dl.mumble.info/latest/stable/client-windows-x64).
 2. Read and Accept the Terms and Conditions.
 3. Click `YES` to the Administrator Prompt.

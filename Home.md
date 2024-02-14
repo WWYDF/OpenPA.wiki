@@ -8,11 +8,11 @@ You can find the latest downloads by clicking [here](/WWYDF/OpenPA/releases).
 
 
 # Getting Started
-**Everything here is required, and in order.** Please don't skip anything and wonder why it doesn't work. All Video Guide links are timestamps of the same video. You can watch the full video [here](#).
+**Everything here is required, and in order.** Please don't skip anything and wonder why it doesn't work. All Video Guide links are timestamps of the same video. You can watch the full video [here](https://youtu.be/mMbHiqQQSqk).
 
 ## r2modman
 First install `r2modman` and download the mod.
-- [Written Installation Guide](https://github.com/WWYDF/OpenPA/wiki/Installation:-Mod-Manager) OR [Video Installation Guide](#)
+- [Written Installation Guide](https://github.com/WWYDF/OpenPA/wiki/Installation:-Mod-Manager) OR [Video Installation Guide](https://youtu.be/mMbHiqQQSqk?t=27)
 
 
 ## Mumble

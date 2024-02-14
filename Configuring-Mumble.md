@@ -1,3 +1,6 @@
+Video Tutorial Timestamp:
+[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)](https://youtu.be/mMbHiqQQSqk?t=687)
+
 # Settings Menu
 Open Mumble, and access settings either with:
 - Click `Configure`, then `Settings`, or

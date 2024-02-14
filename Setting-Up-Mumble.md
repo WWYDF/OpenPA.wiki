@@ -1,3 +1,5 @@
+Setting Up Mumble
+
 > Remember that the mod only currently supports Windows, and that MacOS and Linux support is untested and unsupported.
 
 ## Installation
@@ -19,11 +21,13 @@ I will now walk you through the pages starting with:
 4. For `System` under `Input Device` and `Output Device`, you should be able to leave as `WASAPI`.
 5. Click next to continue.
 
+---
 ### Device Tuning
 This will see how performant your soundcard is. An audio example will play and you want to see how far the slider can go down before it induces static or popping. Lower is better.
 
 Any motherboard created within the last few years should be able to handle 10ms just fine.
 
+---
 ### Volume Tuning
 This part would be best to just read the installer's directions directly. It requires you to open the Sound Panel in Windows which you can find by:
 1. Open `Start`. (Press Windows button)
@@ -36,6 +40,7 @@ This part would be best to just read the installer's directions directly. It req
 
 > Keep in mind that changing any of the values in the `Sounds` Panel from their original state will require you to adapt your volume adjustments in other applications like Discord.
 
+---
 ### Voice Activity Detection
 This step is very important, otherwise you would wake up sleepers on accident while using TalkState.
 
@@ -48,6 +53,7 @@ This step is very important, otherwise you would wake up sleepers on accident wh
 
 Play with the settings a bit and find where it fits. Don't worry if your keyboard is a bit too loud, we will move to Noise Suppression later.
 
+---
 ### Quality Settings
 Here you can leave it as `balanced`. If you are a streamer and care about audio quality, you can pick `high`. You can even change this later to go as high as `192kb/s`. Although if you, the server, or any of your friends have either;
 - Bandwidth limits
@@ -55,16 +61,19 @@ Here you can leave it as `balanced`. If you are a streamer and care about audio 
 
 you should stay away from `high` and only use `balanced` or even `low`.
 
+---
 ### Positional Audio
 1. Click `Use Headphones`.
 2. You should be able to hear the audio sample rotating around you clockwise.
 3. Click `Next >` if true.
 
+---
 ### Certificate Management
 Here we will simply select `Automatic certificate creation`.
 
 When you join a server, Mumble will register and self-sign a certificate for you to encrypt your packets.
 
+---
 ### Consent to Transmission of Data
 If you want to use the public server browser, you will need to click `Yes` here. This sends your IP to each server on the browser. Although, regardless of this option your IP will be sent to the server you ultimately decide on connecting to anyway.
 

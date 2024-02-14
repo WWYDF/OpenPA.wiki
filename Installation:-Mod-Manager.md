@@ -10,7 +10,7 @@
 
 > **Video Tutorial of Segment:**
 
-[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)]()
+[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)](https://youtu.be/mMbHiqQQSqk?t=27)
 
 
 # For Pre-releases:
@@ -28,4 +28,4 @@
 
 > **Video Tutorial of Segment:**
 
-[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)]()
+[![click here for video](https://i.imgur.com/5mdVBjB.jpeg)](https://youtu.be/mMbHiqQQSqk?t=205)

@@ -8,7 +8,8 @@
 6. Click **"Play Modded"** in the top left.
 7. Follow the Mumble Client steps [here](https://github.com/WWYDF/OpenPA#mumble-client-setup)
 
-## Video Tutorial of Segment:
+> **Video Tutorial of Segment:**
+
 [![click here for video](https://i.imgur.com/5mdVBjB.jpeg)]()
 
 
@@ -25,5 +26,6 @@
 9. Go back to r2modman, and click "START MODDED" at the top left. It will not show up on your mod list.
 10. If you read the BepInEx console, you should see `Loading "PositionalAudio x.x.x"` somewhere.
 
-## Video Tutorial of Segment:
+> **Video Tutorial of Segment:**
+
 [![click here for video](https://i.imgur.com/5mdVBjB.jpeg)]()

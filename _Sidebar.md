@@ -2,6 +2,7 @@
 - [Installation: Mod Manager](https://github.com/WWYDF/OpenPA/wiki/Installation:-Mod-Manager)
    - [For Releases](https://github.com/WWYDF/OpenPA/wiki/Installation:-Mod-Manager#for-releases-easy-way)
    - [For Pre-Releases](https://github.com/WWYDF/OpenPA/wiki/Installation:-Mod-Manager#for-pre-releases)
+   - [Config Options](https://github.com/WWYDF/OpenPA/wiki/Config-Options)
 - [Installing Mumble](https://github.com/WWYDF/OpenPA/wiki/Setting-Up-Mumble)
    - [Download & Install](https://github.com/WWYDF/OpenPA/wiki/Setting-Up-Mumble#installation)
    - [First Time Setup](https://github.com/WWYDF/OpenPA/wiki/Setting-Up-Mumble#installation)
